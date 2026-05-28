@@ -1,0 +1,92 @@
+body
+{
+font-family:"Times New Roman";
+background-image:url("../img/fondo.gif");
+min-height: 100vh;
+background-size: cover; 
+background-position: center; 
+background-repeat: no-repeat;
+background-attachment: fixed;
+color:#fff;
+text-align:left;
+}
+header
+{
+padding:7px;
+border-radius: 20px;
+}
+h1
+{
+font-family:"Arial black";
+word-spacing: 50%;
+text-transform: uppercase;
+font-size:50px;
+color:#7FFFD4;
+text-align: center;
+}
+.a div
+{
+font-size:28px;
+padding: 2%;
+border-radius: 20px;
+margin:1% 8%;
+border:double #000 10px;
+width: 40%;
+box-shadow: 0 0 40px #7FFFD4;
+}
+
+.a ul
+{
+font-size:28px;
+padding: 2%;
+border-radius: 20px;
+margin:0% 4%;
+border:double #000 10px;
+width: fit-content;
+box-shadow: 0 0 40px #7FFFD4;
+list-style-type:circle;
+}
+
+.a
+{
+display: flex;
+}
+
+h2
+{
+margin:0% 0%;
+font-family:"Lucida Handwriting";
+font-size:40px;
+text-decoration: underline;
+text-transform: capitalize;
+color:Yellow;
+text-align: left;
+}
+hr
+{
+box-shadow: 0 0 20px red;
+border-radius: 10px;
+}
+
+header, div div, ul, h2
+{
+background-color: rgba(0, 128, 128, 0.7);
+}
+
+ul span
+{
+text-decoration: underline;
+font-weight: bold;
+}
+
+h2, div, ul
+{
+padding: 2%;
+border-radius: 20px;
+}
+marquee
+{
+font-size: 25px;
+color: #000;
+background-color: rgba(117, 195, 255, 0.7);
+}
